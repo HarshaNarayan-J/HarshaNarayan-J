@@ -47,7 +47,7 @@ Tools: pandas, scipy, statsmodels. Zero machine learning.
 - Be the person who is annoyingly cautious
 
 ## 📡 Contact
-`ping` me on [LinkedIn](linkedin.com/in/harshanarayan-j)
+`ping` me on [LinkedIn](https://www.linkedin.com/in/harshanarayan-j/)
 
 ```console
 root@harsha:~$ exit
